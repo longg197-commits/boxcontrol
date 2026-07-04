@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BoxControl Demo</string>
+    <string name="hello_world">Hello World</string>
+    <string name="demo_hint">Android 盒子管理应用 Demo 已运行</string>
+</resources>
