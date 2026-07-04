@@ -2,10 +2,6 @@
 
 本文档用于说明 `BoxControl TV Guard` 的安装、授权、配置和日常使用方法。
 
-APK 下载地址：
-
-- `https://dev.junlong1.online/files/tvcontrol-debug.apk`
-
 本地构建产物：
 
 - `/Users/junlong/work/boxControl/tvcontrol/build/outputs/apk/debug/tvcontrol-debug.apk`
@@ -39,15 +35,7 @@ APK 下载地址：
 
 ## 三、安装方法
 
-### 方法 1：直接下载 APK 安装
-
-在浏览器打开：
-
-- `https://dev.junlong1.online/files/tvcontrol-debug.apk`
-
-下载安装到手机或盒子后完成安装。
-
-### 方法 2：使用 ADB 安装
+### 方法 1：使用 ADB 安装
 
 ```bash
 adb connect <盒子IP>:5555
@@ -60,6 +48,10 @@ adb install -r tvcontrol-debug.apk
 ```bash
 adb install -r /Users/junlong/work/boxControl/tvcontrol/build/outputs/apk/debug/tvcontrol-debug.apk
 ```
+
+### 方法 2：从你自己的分发地址安装
+
+如果你有自己的文件分发地址，也可以先上传 APK，再在浏览器中下载安装。
 
 ## 四、首次使用步骤
 

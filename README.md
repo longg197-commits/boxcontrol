@@ -76,5 +76,5 @@ adb install -r tvcontrol/build/outputs/apk/debug/tvcontrol-debug.apk
 ## 说明文档
 
 - `Hello World`：`/Users/junlong/work/boxControl/README.md`
-- 上传说明：`/Users/junlong/work/boxControl/UPLOAD_GUIDE.md`
 - TV 管控说明：`/Users/junlong/work/boxControl/TV_CONTROL_GUIDE.md`
+- 使用说明：`/Users/junlong/work/boxControl/TVCONTROL_USAGE.md`
